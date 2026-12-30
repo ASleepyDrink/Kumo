@@ -1,0 +1,23 @@
+{
+  "name": "kumo",
+  "productName": "Kumo",
+  "version": "0.1.0",
+  "description": "Read manga and watch anime with Mihon and Aniyomi extensions on the desktop",
+  "author": "Kumo",
+  "license": "MPL-2.0",
+  "private": true,
+  "main": "app/main.cjs",
+  "scripts": {
+    "engine": "bash engine/build.sh",
+    "ui": "vite build ui",
+    "start": "npm run ui && electron ."
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.3",
+    "hls.js": "^1.7.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}

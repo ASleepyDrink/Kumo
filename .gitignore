@@ -1,0 +1,18 @@
+node_modules/
+ui/dist/
+engine/dist/
+android/out/
+
+# Third-party downloads, fetched by setup.sh
+engine/vendor/
+tools/
+
+# The key that signs the Android app. Never publish it.
+android/signing/
+*.keystore
+*.jks
+password.txt
+
+*.log
+.env*
+.claude/
